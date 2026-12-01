@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profile</title>
+</head>
+<body>
+    {% for comment in comments %}
+        <ul>
+            {% if comment.user_image %}
+                <li><img src="{{ comment.user_image.url }}" alt="user image"></li>
+            {% else %}
+                <li>No image</li>
+            {% endif %}
+        </ul>
+    {% endfor %}
+</body>
+</html>

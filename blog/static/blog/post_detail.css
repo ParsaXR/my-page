@@ -1,0 +1,303 @@
+body {
+  background-color: #e7e7e7;
+}
+
+#main-navigation {
+  background-color: #390281;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#summary {
+  margin: 8rem auto 3rem auto;
+  padding: 2rem;
+  width: 90%;
+  max-width: 90rem;
+  border-radius: 16px;
+  background-color: #5706c0;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  min-height: 22rem;
+}
+
+#summary h2 {
+  color: white;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  margin-right: 20rem;
+}
+
+#summary article {
+  position: absolute;
+  top: 2rem;
+  right: 3rem;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  text-align: right;
+  color: white;
+}
+
+#summary article img {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 12px;
+  object-fit: cover;
+  transform: rotateZ(5deg);
+  border: 5px solid white;
+  margin-bottom: 1rem;
+}
+
+#summary address {
+  font-weight: bold;
+}
+
+#summary a {
+  color: white;
+  text-decoration: none;
+}
+
+#summary time {
+  font-weight: bold;
+} 
+
+main {
+  width: 90%;
+  max-width: 90rem;
+  margin: 3rem auto;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.tag {
+  background-color: white;
+  color: #390281;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+#comment,
+#comments {
+  width: 90%;
+  max-width: 50rem;
+  margin: 3rem auto;
+}
+
+#comment form {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#comment form div {
+  margin-bottom: 1rem;
+}
+
+#comment label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #390281;
+}
+
+#comment input,
+#comment textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+#comment textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+#comment input:focus,
+#comment textarea:focus {
+  outline: none;
+  border-color: #5706c0;
+}
+
+#comment button {
+  padding: 0.75rem 2rem;
+  font: inherit;
+  font-weight: bold;
+  color: white;
+  background-color: #390281;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#comment button:hover {
+  background-color: #5706c0;
+}
+
+#comment .errorlist {
+  padding-left: 1.25rem;
+  color: #b00020;
+}
+
+#comments ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#comments li {
+  background-color: white;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-left: 6px solid #5706c0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#comments h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.3rem;
+  color: #390281;
+}
+
+#comments p {
+  margin: 0 0 1rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+#comments h3 {
+  display: inline-block;
+  margin: 0;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  color: white;
+  background-color: #390281;
+  border-radius: 8px;
+}
+
+#summary form {
+  margin-top: 2rem;
+}
+
+#summary .read-later,
+#summary .saved {
+  padding: 0.7rem 1.6rem;
+  font: inherit;
+  font-weight: bold;
+  border: 2px solid white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+#summary .read-later:hover,
+#summary .saved:hover {
+  transform: translateY(-2px);
+}
+
+#summary .read-later {
+  color: white;
+  background-color: transparent;
+}
+
+#summary .read-later:hover {
+  color: #390281;
+  background-color: white;
+}
+
+#summary .saved {
+  color: #390281;
+  background-color: white;
+}
+
+#summary .saved:hover {
+  color: white;
+  background-color: #390281;
+}
+
+#comment .errorlist {
+  display: block;
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+#comment .errorlist li {
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #b00020;
+  background-color: #fdecef;
+  border-left: 4px solid #b00020;
+  border-radius: 8px;
+}
+
+#comment .errorlist li + li {
+  margin-top: 0.5rem;
+}
+
+#comment .errorlist li::before {
+  content: "⚠ ";
+}
+
+#comment input[aria-invalid="true"],
+#comment textarea[aria-invalid="true"] {
+  border-color: #b00020;
+}
+
+#comment {
+  max-width: 50rem;
+}
+
+#comment form {
+  padding: 1.5rem;
+  border-top: 6px solid #5706c0;
+}
+
+#comment h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  color: #390281;
+}
+
+#comment .comment-hint {
+  margin: 0 0 1.25rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+#comment form div {
+  margin-bottom: 0.75rem;
+}
+
+#comment label {
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+#comment input,
+#comment textarea {
+  padding: 0.5rem 0.75rem;
+}
+
+#comment textarea {
+  height: 6rem;
+  min-height: 6rem;
+}
+
+#comment button {
+  width: 100%;
+  padding: 0.6rem;
+}
+
+
+
+#comment h2,
+#comment .comment-hint {
+  text-align: center;
+}
